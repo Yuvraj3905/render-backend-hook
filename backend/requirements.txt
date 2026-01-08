@@ -1,0 +1,12 @@
+langgraph
+langchain-groq
+langchain-community
+tavily-python
+python-dotenv
+pydantic
+fastapi
+uvicorn
+motor
+razorpay
+PyJWT
+cryptography
